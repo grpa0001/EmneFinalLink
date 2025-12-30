@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YoungTravel</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li><a href="Index.html">home</a></li>
+          <li><a href="">about</a></li>
+          <li><a href="">Destinationer</a></li>
+          <li><a href="">Programmer</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="mainSlider">
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="Sky.jpg" alt="Bluesky" /></div>
+            <div class="swiper-slide"><img src="Lake.jpg" alt="Lake" /></div>
+            <div class="swiper-slide">
+              <img src="Europe.jpg" alt="Europe" />
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <!-- Initialize Swiper -->
+        <script>
+          var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 30,
+            centeredSlides: true,
+            autoplay: {
+              delay: 2500,
+              disableOnInteraction: false,
+            },
+            pagination: {
+              el: ".swiper-pagination",
+              clickable: true,
+            },
+            navigation: {
+              nextEl: ".swiper-button-next",
+              prevEl: ".swiper-button-prev",
+            },
+          });
+        </script>
+      </section>
+
+      <section class="destinations-section">
+        <h2 class="title">DESTINATIONS</h2>
+
+        <div class="destinations-grid">
+          <div class="destination usa">
+            <a href="infosite.html">
+              <img src="USA.webp" alt="USA" />
+              <p>USA</p>
+            </a>
+          </div>
+
+          <div class="destination asia">
+            <a href="Asia.html">
+              <img src="Asia.webp" alt="Asia" />
+              <p>Asia</p>
+            </a>
+          </div>
+
+          <div class="destination europe">
+            <a href="Europe.html">
+              <img src="Europe.webp" alt="Europe" />
+              <p>Europe</p>
+            </a>
+          </div>
+
+          <div class="destination southamerica">
+            <a href="SouthAmerica.html">
+              <img src="South America.webp" alt="South America" />
+              <p>South America</p>
+            </a>
+          </div>
+
+          <div class="destination africa">
+            <a href="Africa.html">
+              <img src="africa.webp" alt="Africa" />
+              <p>Africa</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>

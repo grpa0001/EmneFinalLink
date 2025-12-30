@@ -1,0 +1,32 @@
+@media (width>=800px) {
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+  }
+
+  .computer {
+    display: grid;
+    grid-column: 2/4;
+  }
+
+  .text_2-1 {
+    display: grid;
+  }
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  dl.grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .order {
+    order: -1;
+  }
+}
